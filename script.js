@@ -1,6 +1,4 @@
-/* -----------------------------------
-   1. Smooth scroll for anchor links
------------------------------------ */
+
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', e => {
     e.preventDefault();
@@ -11,9 +9,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
   });
 });
 
-/* -----------------------------------
-   2. Button hover interaction
------------------------------------ */
+
 const buttons = document.querySelectorAll('button, .btn');
 
 buttons.forEach(btn => {
@@ -27,9 +23,7 @@ buttons.forEach(btn => {
   });
 });
 
-/* -----------------------------------
-   3. Product card hover (Recently Viewed, Gifts, Reviews)
------------------------------------ */
+
 const cards = document.querySelectorAll(
   '.product-card, .gift-card, .review-card'
 );
@@ -47,9 +41,6 @@ cards.forEach(card => {
   });
 });
 
-/* -----------------------------------
-   4. Image subtle zoom on hover
------------------------------------ */
 const images = document.querySelectorAll('.product-card img, .gift-card img');
 
 images.forEach(img => {
@@ -63,9 +54,7 @@ images.forEach(img => {
   });
 });
 
-/* -----------------------------------
-   5. Click feedback (fake but premium)
------------------------------------ */
+
 buttons.forEach(btn => {
   btn.addEventListener('click', () => {
     btn.innerText = 'Added ✓';
@@ -74,3 +63,4 @@ buttons.forEach(btn => {
     }, 1200);
   });
 });
+
